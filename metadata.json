@@ -1,0 +1,8 @@
+{
+  "name": "ShopVoice: Smart Order Assistant",
+  "description": "An AI-powered voice call management app for shopkeepers to handle customer orders, transcribe requests, and manage stock via real-time conversation.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
